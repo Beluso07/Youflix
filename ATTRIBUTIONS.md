@@ -1,3 +1,7 @@
-This Figma Make file includes components from [shadcn/ui](https://ui.shadcn.com/) used under [MIT license](https://github.com/shadcn-ui/ui/blob/main/LICENSE.md).
+# Attributions
 
-This Figma Make file includes photos from [Unsplash](https://unsplash.com) used under [license](https://unsplash.com/license).
+Youflix uses publicly available remote media for demonstration purposes:
+
+- Movie poster and backdrop images are loaded from TMDB image URLs.
+- Trailer videos are embedded from YouTube.
+- Interface icons are provided by `lucide-react`.

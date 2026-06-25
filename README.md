@@ -1,11 +1,22 @@
+# Youflix
 
-  # Adicionar trailers e imagens reais
+Aplicacao React + Vite pronta para deploy na Vercel.
 
-  This is a code bundle for Adicionar trailers e imagens reais. The original project is available at https://www.figma.com/design/V9fQpEaV9f2rSkp5d0o4ux/Adicionar-trailers-e-imagens-reais.
+## Rodar localmente
 
-  ## Running the code
+```bash
+npm install
+npm run dev
+```
 
-  Run `npm i` to install the dependencies.
+## Build de producao
 
-  Run `npm run dev` to start the development server.
-  
+```bash
+npm run build
+```
+
+Na Vercel, use as configuracoes padrao para Vite:
+
+- Build command: `npm run build`
+- Output directory: `dist`
+- Install command: `npm install`
